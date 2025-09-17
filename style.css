@@ -1,0 +1,293 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navtop{
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    background-color: cornsilk;
+    padding-left: 10px;
+    padding-right: 10px;
+    display: flex;
+    box-shadow: 0px 3px 55px 0px rgb(0, 0, 0.15);
+}
+.navtop .navside a{
+    float: left;
+    margin-top: 5px;
+    padding: 25px;
+    color: black;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    align-content: center;
+    justify-content: right;
+    text-decoration: none;
+    text-align: center;
+}
+.navside a:hover{
+    color: violet;
+    transition: all 0.5s ease;
+}
+.navright{
+    float: right;
+    margin-top: 31px;
+    text-align: right;
+}
+#search{
+    padding: 3px;
+    font-size: 17px;
+    border-radius: 8px;
+}
+.btn{
+    padding: 4px;
+    border: 2px solid black;
+    border-radius: 8px;
+    background-color: lavender;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: black;
+    color: violet;
+    border: none;
+    border-bottom: 4px solid blueviolet;
+    transition: 0.3s;
+}
+.background img{
+    width: 100%;
+    align-content: center;
+    background-size: cover;
+    background-blend-mode: darken;
+}
+.product h1{
+    color: black;
+    text-align: center;
+    padding: 30px;
+}
+.product{
+    padding-bottom: 50px;
+}
+.product .product_content{
+    display: flex;
+    margin-right: 5%;
+    margin-left: 5%;
+}
+.product .product_content .item{
+    width: 33.33%;
+    margin: 10px;
+    height: auto;
+}
+.product .product_content .item:hover{
+    box-shadow: 0px 3px 65px 0px rgba(7, 2, 2, 0.5);
+}
+.product .product_content .item .itemimg{
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+.product .product_content .item .itemimg img{
+    width: 100%;
+    height: 250px;
+}
+.product .product_content .item .item_content{
+    text-align: center;
+}
+.product .product_content .item .item_content h3{
+    padding: 2px;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.product .product_content .item .item_content p{
+    padding: 10px;
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.product .product_content .item .item_content a{
+    text-decoration: none;
+    padding: 4px;
+    margin: 50px;
+    background-color: lavender;
+    color: black;
+    font-weight: bold;
+    border: 2px solid black;
+    border-radius: 8px;
+}
+.product .product_content .item .item_content a:hover{
+    background-color: black;
+    color: violet;
+    border: none;
+    border-bottom: 4px solid blueviolet;
+    transition: 0.3s;
+}
+.aboutus{
+    padding: 250px;
+}
+.aboutus h1{
+    color: blueviolet;
+    font-size: 70px;
+    padding: 20px;
+    text-align: center;
+    text-shadow: lavender;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+}
+.aboutus p{
+    font-size: 40px;
+    padding: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+
+}
+.login{
+    padding: 100px;
+    background: linear-gradient(to bottom, #33ccff 0%, #ff99cc 100%);
+    background-size: cover;
+}
+.login h1{
+    color: blueviolet;
+    text-align: center;
+    padding: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.login .loginform{
+    text-align: center;
+}
+.login .loginform form{
+    padding: 50px;
+}
+.login .loginform form input{
+    padding: 10px;
+    width: 30%;
+    margin: 10px;
+    border-color: black;
+    border-radius: 10px;
+}
+.login .loginform form button{
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    background-color: lavender;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+.login .loginform form button:hover{
+    background-color: black;
+    color: violet;
+    border: none;
+    border-bottom: 4px solid blueviolet;
+    transition: 0.3s;
+}
+.login .loginform form p{
+    padding: 20px;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+}
+.login .loginform form a{
+    text-decoration: none;
+    font-size: 15px;
+}
+.contactus{
+    padding: 100px;
+}
+.contactus h1{
+    color: blueviolet;
+    text-align: center;
+    padding: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.contactus .gmap{
+    border: 10px solid purple;
+}
+.contactus .contactcontent{
+    padding: 20px;
+    font-size: 20px;
+}
+
+footer{
+    background-color: #9D61AA;
+    padding: 30px;
+}
+footer .pages{
+    text-align: center;
+}
+footer .pages h3{
+    color: black;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 5px;
+}
+footer .pages a{
+    text-decoration: none;
+    margin: 10px;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+footer .pages a:hover{
+    color: lavender;
+}
+footer .doc{
+    text-align: center;
+}
+footer .doc h3{
+    color: black;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 5px;
+}
+footer .doc a{
+    text-decoration: none;
+    margin: 10px;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+footer .doc a:hover{
+    color: lavender;
+}
+footer .social{
+    text-align: center;
+}
+footer .social h3{
+    color: black;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 5px;
+}
+footer .social a{
+    padding: 20px;
+    font-size: 35px;
+    color: black;
+    margin: 5px;
+}
+footer .social a:hover{
+    color: lavender;
+}
+footer .contact{
+    text-align: center;
+}
+footer .contact h3{
+    color: black;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 5px;
+}
+footer .contact a{
+    padding: 20px;
+    font-size: 35px;
+    color: black;
+    margin: 5px;
+}
+footer .contact a:hover{
+    color: lavender;
+}
+footer p{
+    text-align: center;
+    margin-top: 15px;
+}

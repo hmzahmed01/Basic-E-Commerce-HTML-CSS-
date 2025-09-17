@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.4/css/fontawesome.min.css" integrity="sha384-jLKHWM3JRmfMU0A5x5AkjWkw/EYfGUAGagvnfryNV3F9VqM98XiIH7VBGVoxVSc7" crossorigin="anonymous">
+    <script src="https://use.fontawesome.com/076671b4d0.js"></script>
+    <script src="https://kit.fontawesome.com/cd21ed7f85.js" crossorigin="anonymous"></script>
+</head>
+<body>
+        <nav class="navtop">
+            <div class="logo"><a href="index.html"><img src="logo.jpg" width="80"></a></div>
+            <div class="navside"> 
+                
+                <a href="about.html">About Us</a>
+                <a href="#">Blogs</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="login.html">Log in/Sign up</a>
+            </div>
+            <div class="navright">
+                <input type="text" name="search" id="search">
+                <button class="btn">Search</button>
+            </div>
+        </nav>
+
+        <div class="login">
+            <h1>LOG IN</h1>
+            <div class="loginform">
+                <form onsubmit="return validation()" name="Submit-googlesheet" method="post">
+                    <input type="email" id="email" name="Email" placeholder="Email-ID"><br>
+                    <span id="erroremail" style="color: red;"></span>
+                    <input type="password" id="password" name="Password" placeholder="Password"><br>
+                    <span id="errorpassword" style="color: red;"></span>
+                    <button type="submit">Log In</button>
+                    <p>Not a member?</p><a href="signup.html">Sign Up</a>
+                </form>
+            </div>
+        </div>
+
+        <footer>
+            <div class="pages">
+                <h3>Pages</h3>
+                <a href="about.html">About Us</a>|
+                <a href="#">Blogs</a>|
+                <a href="services.html">Services</a>|
+                <a href="login.html">Log in</a>|
+                <a href="signup.html">Sign up</a>
+            </div>
+            <div class="doc">
+                <h3>Documents</h3>
+                <a href="#">Privacy Policy</a>|
+                <a href="#">Terms Of use</a>|
+                <a href="#">Refund Policy</a>
+            </div>
+            <div class="social">
+                <h3>Follow us</h3>
+                <a href=""><i class="fab fa-facebook-f"></i></a>
+                <a href=""><i class="fab fa-instagram"></i></a>
+                <a href=""><i class="fab fa-linkedin-in"></i></a>
+                <a href=""><i class="fab fa-twitter"></i></a>
+            </div>
+            <div class="contact">
+                <h3>Contact Us</h3>
+                <a href=""><i class="fab fa-whatsapp"></i></a>
+                <a href=""><i class="far fa-envelope"></i></a>
+                <a href=""><i class="fas fa-phone-alt"></i></a>
+            </div>
+            <hr>
+            <p>Copyright &copy; 2021 All Rights Reserved</p>
+        </footer>
+        <script type="text/javascript">
+            function validation(){
+                var email=document.getElementById('email').value;
+                var password=document.getElementById('password').value;
+
+                var emailcheck = /^[A-Za-z_0-9.]{3,}@[A-Za-z]{3,}[.]{1}[A-Za-z.]{2,6}$/;
+                var passwordcheck = /^[A-Za-z0-9]{6,}$/;
+
+                if(emailcheck.test(email)){
+                    document.getElementById('erroremail').innerHTML=" ";
+                }
+                else{
+                    document.getElementById('erroremail').innerHTML="**Enter valid email Id";
+                    return false;
+                }  
+                if(passwordcheck.test(password)){
+                    document.getElementById('errorpassword').innerHTML=" ";
+                }
+                else{
+                    document.getElementById('errorpassword').innerHTML="**Incorrect Password";
+                    return false;
+                }
+            }
+        </script>
+        <script type="text/javascript">
+            const scriptURL =
+                'https://script.google.com/macros/s/AKfycby3UCPdXYEm05AzQNkjsMAovJduAyQaHAqVe-DsbfUWcZVlq1jE4BDcJGFcn0i1-PkUXQ/exec'
+            const form = document.forms['Submit-googlesheet']
+         
+            form.addEventListener('submit', e => {
+                e.preventDefault()
+                fetch(scriptURL, {
+                        method: 'POST',
+                        body: new FormData(form)
+                    })
+                    .then(response => alert(
+                        "Successfully Logged in"))
+                    .catch(error => console.error('Error!', error.message))
+            })
+         
+         </script>
+         
+        </body>
+        </html>
+        
